@@ -42,8 +42,7 @@
 
 ####   Messages to nonexistent receivers
 
-###### If the current node gets sent a message destined for a receiver not registered on this node, pass it on
- to neighbouring nodes
+###### If the current node gets sent a message destined for a receiver not registered on this node, pass it on to neighbouring nodes
 **POST** to `/receiveMessage`
 ```javascript
 {
